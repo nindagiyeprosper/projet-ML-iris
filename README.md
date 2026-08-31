@@ -28,7 +28,7 @@ Tous les graphiques s'affichent directement dans le notebook.
 ├── requirements.txt # Dépendances Python
 ├── README.md # Ce fichier
 └── DONNEES/
-    └── Iris_dataset.xlsx # Dataset Wine exporté en Excel
+    └── Iris_dataset.xlsx # Dataset iris  exporté en Excel
 ```
 Des dossiers de configuration se genèrent automatiquement après l'execution du code
 

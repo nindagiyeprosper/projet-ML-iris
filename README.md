@@ -55,7 +55,7 @@ la lisibilité et la visualisation qui est importé d'après ce code:
 ```python
 from IPython.display import display, HTML
 ```
--Le  fichier Excel permettant une exploration des données avec d'autres outils
+- Le  fichier Excel permettant une exploration des données avec d'autres outils
 comme Excel, Power BI,etc.
 
 ## 🚀 Installation
